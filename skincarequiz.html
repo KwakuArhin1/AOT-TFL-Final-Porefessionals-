@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+        <title>Fern Skincare</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+        <link rel="stylesheet" href="./index.css">
+         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script> 
+    </head>
+
+    
+    
+    <body class="quizpage">
+        <!-- NavBar -->
+        <div class="nav-wrap">
+        <nav class="navbar navbar-expand-lg navbar-light">
+            <div class="container-fluid justify-content-center"> 
+            <a class="navbar-brand" href="../index.html">
+                <img src="../logo.png" alt="Fern Skincare">
+            </a>
+                <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                    <div class="navbar-nav text-center gap-3">
+                        <a class="nav-item nav-link" href="../index.html">Home<span class="sr-only"></span></a> <a class="nav-item nav-link" href="../products.html">Products</a> <a class="nav-item nav-link" href="../skincareTips.html">Skincare Tips</a> <a class="nav-item nav-link" href="../aboutUs.html">About Us</a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+
+        <!-- Icons -->
+            <div class="nav-icons">
+                <a href="#fernAccountModal" title="Account" aria-label="Account" role="button" data-bs-toggle="modal" data-bs-target="#fernAccountModal"><i class="bi bi-person"></i></a>
+
+                <a href="#fernCartDrawer" title="Cart" aria-label="Cart" role="button" data-bs-toggle="offcanvas" data-bs-target="#fernCartDrawer"><i class="bi bi-bag"></i></a>
+            </div>
+        </div>
+
+        <div class="container my-5">
+            <div class="quiz-box">
+                <form>
+                <div class="tab-content">
+                    <!-- Q1 -->
+                    <div class="tab-pane fade show active" id="q1">
+                        <p class="small fw-bold text-uppercase">Question 1 of 4</p>
+                        <h2 class="mb-4">How would you describe your current skincare routine?</h2>
+
+                        <input type="radio" name="q1" id="q1-1" class="quiz-radio">
+                        <label for="q1-1" class="quiz-choice">Beginner, little to no experience need something simple</label><br>
+
+                        <input type="radio" name="q1" id="q1-2" class="quiz-radio">
+                        <label for="q1-2" class="quiz-choice">I occasionally wash my face, but want a consistent routine</label><br>
+
+                        <input type="radio" name="q1" id="q1-3" class="quiz-radio">
+                        <label for="q1-3" class="quiz-choice">I have a routine, but I need to fix which products I use and want my face to glow</label><br>
+
+                        <input type="radio" name="q1" id="q1-4" class="quiz-radio">
+                        <label for="q1-4" class="quiz-choice">Low maintenance, quick easy daily routine</label>
+
+                        <div class="nav next-box mt-4 d-flex justify-content-end">
+                            <button type="button" class="btn btn-dark px-3 next-btn" data-bs-toggle="pill" data-bs-target="#q2">Next</button>
+                        </div>
+                    </div>
+
+                    <!-- Q2 -->
+                    <div class="tab-pane fade" id="q2">
+                        <p class="small fw-bold text-uppercase">Question 2 of 4</p>
+                        <h2 class="mb-4">How does your skin feel throughout the day?</h2>
+
+                        <input type="radio" name="q2" id="q2-1" class="quiz-radio">
+                        <label for="q2-1" class="quiz-choice">Dry, tight, or a little flaky</label><br>
+
+                        <input type="radio" name="q2" id="q2-2" class="quiz-radio">
+                        <label for="q2-2" class="quiz-choice">Oily, used to clogged pores</label><br>
+
+                        <input type="radio" name="q2" id="q2-3" class="quiz-radio">
+                        <label for="q2-3" class="quiz-choice">Dry on the cheeks, sunburnt</label><br>
+
+                        <input type="radio" name="q2" id="q2-4" class="quiz-radio">
+                        <label for="q2-4" class="quiz-choice">Balanced, sometimes sensitive</label>
+
+                        <div class="nav next-box mt-4 d-flex justify-content-end align-items-center">
+                            <button type="button" class="btn btn-dark px-3 next-btn" data-bs-toggle="pill" data-bs-target="#q3">Next</button>
+                        </div>
+                    </div>
+
+                    <!-- Q3 -->
+                    <div class="tab-pane fade" id="q3">
+                        <p class="small fw-bold text-uppercase">Question 3 of 4</p>
+                        <h2 class="mb-4">What do you often do throughout the day?</h2>
+
+                        <input type="radio" name="q3" id="q3-1" class="quiz-radio">
+                        <label for="q3-1" class="quiz-choice">Outdoors often, or in the sun a lot</label><br>
+
+                        <input type="radio" name="q3" id="q3-2" class="quiz-radio">
+                        <label for="q3-2" class="quiz-choice">Mostly indoors</label><br>
+
+                        <input type="radio" name="q3" id="q3-3" class="quiz-radio">
+                        <label for="q3-3" class="quiz-choice">Very active, always moving</label><br>
+
+                        <input type="radio" name="q3" id="q3-4" class="quiz-radio">
+                        <label for="q3-4" class="quiz-choice">Balanced, looking for a relaxing self-care routine</label>
+
+                        <div class="nav next-box mt-4 d-flex justify-content-end align-items-center">
+                            <button type="button" class="btn btn-dark px-3 next-btn" data-bs-toggle="pill" data-bs-target="#q4">Next</button>
+                        </div>
+                    </div>
+
+                    <!-- Q4 -->
+                    <div class="tab-pane fade" id="q4">
+                        <p class="small fw-bold text-uppercase">Question 4 of 4</p>
+                        <h2 class="mb-4">What is your main goal for your skin?</h2>
+
+                        <input type="radio" name="q4" id="q4-starter" class="quiz-radio">
+                        <label for="q4-starter" class="quiz-choice">Building a starter routine</label><br>
+
+                        <input type="radio" name="q4" id="q4-glow" class="quiz-radio">
+                        <label for="q4-glow" class="quiz-choice">Deep hydration, instant glow</label><br>
+
+                        <input type="radio" name="q4" id="q4-balance" class="quiz-radio">
+                        <label for="q4-balance" class="quiz-choice">Clear pores and keep oil balanced</label><br>
+
+                        <input type="radio" name="q4" id="q4-protect" class="quiz-radio">
+                        <label for="q4-protect" class="quiz-choice">Protect my skin barrier</label>
+
+                        <div class="next-box next-starter mt-4 justify-content-end align-items-center">
+                            <a href="../quizresults/result-starter.html" class="btn btn-dark px-3">Next</a>
+                        </div>
+
+                        <div class="next-box next-glow mt-4 justify-content-end align-items-center">
+                            <a href="../quizresults/result-glow.html" class="btn btn-dark px-3">Next</a>
+                        </div>
+
+                        <div class="next-box next-balance mt-4 justify-content-end align-items-center">
+                            <a href="../quizresults/result-balance.html" class="btn btn-dark px-3">Next</a>
+                        </div>
+
+                        <div class="next-box next-protect mt-4 justify-content-end align-items-center">
+                            <a href="../quizresults/result-protect.html" class="btn btn-dark px-3">Next</a>
+                        </div>
+                    </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cart Modal -->
+        <div class="offcanvas offcanvas-end" id="fernCartDrawer" tabindex="-1" aria-labelledby="fernCartDrawerLabel">
+            <div class="offcanvas-header border-bottom">
+                <h5 class="offcanvas-title fw-semibold" id="fernCartDrawerLabel">Your Cart</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+
+            <div class="offcanvas-body d-flex flex-column justify-content-between">
+                <div id="cartItemsContainer" class="overflow-auto pe-1">
+                <div class="text-center py-5">
+                    <p class="text-muted mb-0">Empty Cart</p>
+                </div>
+            </div>
+
+                <div class="border-top pt-3">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <span class="text-muted small">Subtotal</span>
+                        <span id="cartSubtotal" class="fw-semibold">$0.00</span>
+                    </div>
+                    <button type="button" class="btn w-100 py-2 text-white" style="background-color: #2f3e32; border-radius: 8px;" data-bs-dismiss="offcanvas">Checkout</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Account Modal -->
+        <div class="modal fade" id="fernAccountModal" tabindex="-1" aria-labelledby="fernAccountModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content border-0 rounded-4 shadow-sm">
+                    <div class="modal-header border-0 pb-0">
+                        <div>
+                            <p class="text-uppercase small mb-1 text-muted" style="letter-spacing: 0.08em;">Fern Skincare</p>
+                            <h5 class="modal-title fw-semibold" id="fernAccountModalLabel">Account Sign In</h5>
+                        </div>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+
+                    <div class="modal-body pt-3">
+                        <form onsubmit="return false;">
+                            <div class="mb-3">
+                                <label for="fernEmail" class="form-label small">Email address</label>
+                                <input type="email" class="form-control" id="fernEmail" placeholder="email@company.com">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="fernPassword" class="form-label small">Password</label>
+                                <input type="password" class="form-control" id="fernPassword" placeholder="Password">
+                            </div>
+
+                            <button type="submit" class="btn w-100 py-2 text-white" style="background-color: #2f3e32; border-radius: 8px;" data-bs-dismiss="modal">Sign In</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer -->
+        <footer class="border-top">
+            <div class="container">
+                <div class="row">
+
+            <!-- Stay In Touch Card -->
+                    <div class="col-md-8">
+                        <div class="card mb-3">
+                            <div class="row g-0">
+                                <div class="col-md-4">
+                                    <img src="./Fern-Footer.png" class="img-fluid rounded-start" >
+                                </div>
+
+                                 <div class="col-md-8">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Sign Up For 15% Off</h5>
+                                        <p class="card-text">Your voice is always wanted to be heard here at Fern. At Fern everyone is family, we're open to questions and problems, we try our best to exceed our customers needs. </p>
+                                        <input class="form-control" type="email" name="email" placeholder="email@company.com">
+                                        <button type="button" class="footer-button">Subscribe</button>
+                                        <p class="footer-provide">By providing your email address you're agreeing to being sent emails on Fern's latest products and thing that we know you'll love to hear. Welcome to the Fern Family, we're glad you're here and we hope you enjoy everything we have to offer, thank you for choosing Fern! (This can be changed at any time)</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+            <!-- Company Card -->
+                    <div class="col-md-4">
+                        <div class="card mb-3">
+                            <div class="card-body">
+                                <h5 class="card-title">Company</h5>
+                                <h6 class="footer-aboutus">Want to learn more about the company? Click here.</h6>
+                                <a href="./aboutUs.html" class="card-link">About Us</a>
+                                <h6 class="footer-products">More Products?</h6>
+                                <a href="./products.html" class="card-link">Products</a>
+                                <h6 class="footer-home">Not sure whats best for you? Click here</h6>
+                                <a href="./skincareTips.html" class="card-link">Skincare Tips</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </body>
+    <script src="./cart.js"></script>
+</html>

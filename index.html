@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+        <title>Fern Skincare</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+        <link rel="stylesheet" href="./index.css">
+         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script> 
+    </head>
+    
+    
+    <body>
+        <!-- NavBar -->
+        <div class="nav-wrap">
+        <nav class="navbar navbar-expand-lg navbar-light">
+            <div class="container-fluid justify-content-center"> 
+            <a class="navbar-brand" href="../index.html">
+                <img src="../logo.png" alt="Fern Skincare">
+            </a>
+                <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                    <div class="navbar-nav text-center gap-3">
+                        <a class="nav-item nav-link active" href="../index.html">Home<span class="sr-only"></span></a> <a class="nav-item nav-link" href="../products.html">Products</a> <a class="nav-item nav-link" href="../skincareTips.html">Skincare Tips</a> <a class="nav-item nav-link" href="../aboutUs.html">About Us</a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+
+        <!-- Icons -->
+            <div class="nav-icons">
+                <a href="#fernAccountModal" title="Account" aria-label="Account" role="button" data-bs-toggle="modal" data-bs-target="#fernAccountModal"><i class="bi bi-person"></i></a>
+
+                <a href="#fernCartDrawer" title="Cart" aria-label="Cart" role="button" data-bs-toggle="offcanvas" data-bs-target="#fernCartDrawer"><i class="bi bi-bag"></i></a>
+            </div>
+        </div>
+
+        <!-- Icons -->
+            <div class="nav-icons">
+                <a href="#fernAccountModal" title="Account" aria-label="Account" role="button" data-bs-toggle="modal" data-bs-target="#fernAccountModal"><i class="bi bi-person"></i></a>
+
+                <a href="#fernCartDrawer" title="Cart" aria-label="Cart" role="button" data-bs-toggle="offcanvas" data-bs-target="#fernCartDrawer"><i class="bi bi-bag"></i></a>
+            </div>
+        </div>
+
+        <!--This is the bootstrap header -->
+        <header class="position-relative">
+            <div class="position-absolute text-start text-dark" style="z-index: 4; top: 25% !important; left: 18%; margin-top: 0 !important;">                
+                <h1>Fern Skincare</h1>
+                <h2>Know what you’re wearing.</h2>
+                <a href="./skincarequiz.html" class="btn btn-custom">Personalized Skincare Quiz</a>
+            </div>
+            <div id="carouselHomeIndicators" class="carousel slide">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselHomeIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselHomeIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselHomeIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                       <img src="./homecarousel1.16.51 PM.png" class="d-block w-100" alt="model">
+                    </div>
+                     <div class="carousel-item">
+                        <img src="./homecarousel2.09.45 PM.png" class="d-block w-100" alt="hydrating face serum">
+                    </div>
+                     <div class="carousel-item">
+                            <img src="./homecarousel3.14.21 PM.png" class="d-block w-100" alt="hydrating face serum">
+                     </div>
+                </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselHomeIndicators" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselHomeIndicators" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+        </header>
+
+
+        <!-- Home Page -->
+
+        <!-- Award-Winning-section -->
+        <section class="home-page" id="home-page">
+            <div class="container">
+                <p class="featured">Featured Products</p>
+                <h2 class= "Award-Winning-section">Award-Winning Best Sellers</h2>
+            </div>
+            <div class="row g-5">
+               <div class="col-md-4">
+                    <div class="card h-100">
+                        <div id="carouselcleanserIndicators" class="carousel slide cleanser">
+                                <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#carouselcleanserIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                                <button type="button" data-bs-target="#carouselcleanserIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                                </div>
+                                <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="./glycerincleanserproduct.png" class="d-block w-100" id="data-cart-img-1" alt="...">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="./cleansermodel.45.26 PM.png" class="d-block w-100" alt="...">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carouselcleanserIndicators" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselcleanserIndicators" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                        </div>
+                         <div class="card-body product-card-home" data-img-id="data-cart-img-1">
+                            <h5 class="card-title product-title">Glycerin Vitamin B Gentle Cleanser</h5>
+                            <p class="card-text">Daily cleanser powered by humectant glycerin and vitamin B5 to cleanse without tightness. Supports a resilient skin barrier while keeping sensitive complexions soft and calm.</p>
+                            <div class="product-meta-row">
+                                <span class="product-price">$21.99</span>
+                                <a href="#fernCartDrawer" title="Cart" aria-label="Cart" role="button" data-bs-toggle="offcanvas" data-bs-target="#fernCartDrawer"><i class="bi bi-bag"></i></a>
+                            </div>
+                            <div class="rating mb-2">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                                <span class="ms-1 text-muted small">4.6 (1354)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div id="carouselhyaluronicIndicators" class="carousel slide hyaluronic">
+                                <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#carouselhyaluronicIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                                <button type="button" data-bs-target="#carouselhyaluronicIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                                </div>
+                                <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="./hyaluronic.35.26 AM.png" class="d-block w-100" id="data-cart-img-2" alt="...">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="./hyaluronicmodel.56.33 PM.png" class="d-block w-100" alt="...">
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carouselhyaluronicIndicators" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselhyaluronicIndicators" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                        </div>
+                         <div class="card-body product-card-home" data-img-id="data-cart-img-2">
+                            <h5 class="card-title product-title">Hyaluronic Sun Serum</h5>
+                            <p class="card-text">Serum that delivers broad-spectrum protection alongside a surfe of hylauronic hydration. Layers invisibly on bare skin or under makeup for a fresh finish.</p>
+                            <div class="product-meta-row">
+                                <span class="product-price">$49.99</span>
+                                <a href="#fernCartDrawer" title="Cart" aria-label="Cart" role="button" data-bs-toggle="offcanvas" data-bs-target="#fernCartDrawer"><i class="bi bi-bag"></i></a>
+                            </div>
+                            <div class="rating mb-2">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                                <span class="ms-1 text-muted small">4.6 (1354)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div id="carouselrosyIndicators" class="carousel slide rosy">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carouselrosyIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#carouselrosyIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                            <img src="./lip.36.18 AM.png" class="d-block w-100" id="data-cart-img-3" alt="...">
+                            </div>
+                            <div class="carousel-item">
+                            <img src="./lipmodel.00.58 PM.png" class="d-block w-100" alt="...">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselrosyIndicators" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselrosyIndicators" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                        </div>
+                         <div class="card-body product-card-home" data-img-id="data-cart-img-3">
+                            <h5 class="card-title product-title">Rosy Lips +Vitamin E</h5>
+                            <p class="card-text">Conditioning botanical lip treatment enriched with antioxidant vitamin E and nourishing plant oils. Softens dry, chapped lips on contact while leaving a natural rosy shine.</p>
+                            <div class="product-meta-row">
+                                <span class="product-price">$21.99</span>
+                                <a href="#fernCartDrawer" title="Cart" aria-label="Cart" role="button" data-bs-toggle="offcanvas" data-bs-target="#fernCartDrawer"><i class="bi bi-bag"></i></a>
+                            </div>
+                            <div class="rating mb-2">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                                <span class="ms-1 text-muted small">4.6 (1354)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div id="carouselglycolicIndicators" class="carousel slide Glycolic">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carouselglycolicIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#carouselglycolicIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                            <img src="./glycolic.36.59 AM.png" id="data-cart-img-4" alt="...">
+                            </div>
+                            <div class="carousel-item">
+                            <img src="./glycolicmodel.06.16 PM.png" class="d-block w-100" alt="...">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselglycolicIndicators" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselglycolicIndicators" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                        </div>
+                         <div class="card-body product-card-home" data-img-id="data-cart-img-4">
+                            <h5 class="card-title product-title"> Glycolic Acid 7% Exfoliating Toner</h5>
+                            <p class="card-text">A gentle resurfacing toner formulated with 7% glycolic acid and soothing botanicals to sweep away dull surface buildup. Promotes smoother texture and clearer radiance when used.</p>
+                            <div class="product-meta-row">
+                                <span class="product-price">$24.99</span>
+                                <a href="#fernCartDrawer" title="Cart" aria-label="Cart" role="button" data-bs-toggle="offcanvas" data-bs-target="#fernCartDrawer"><i class="bi bi-bag"></i></a>
+                            </div>
+                            <div class="rating mb-2">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <span class="ms-1 text-muted small">4.6 (1354)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div id="carouseleyeIndicators" class="carousel slide eye">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carouseleyeIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#carouseleyeIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                            <img src="./eyeproduct.png" id="data-cart-img-5" alt="...">
+                            </div>
+                            <div class="carousel-item">
+                            <img src="./eyemodel.06.32 PM.png" class="d-block w-100" alt="...">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouseleyeIndicators" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouseleyeIndicators" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                        </div>
+                         <div class="card-body product-card-home" data-img-id="data-cart-img-5">
+                            <h5 class="card-title product-title">Fern Magic Eye Cream</h5>
+                            <p class="card-text">Rich eye treatment crafted to hydrate delicate under-eye skin and soften the look of fine lines. Helps brighten tired-looking eyes for a firmer, well-rested appearance.</p>
+                            <div class="product-meta-row">
+                                <span class="product-price">$78.99</span>
+                                <a href="#fernCartDrawer" title="Cart" aria-label="Cart" role="button" data-bs-toggle="offcanvas" data-bs-target="#fernCartDrawer"><i class="bi bi-bag"></i></a>
+                            </div>
+                            <div class="rating mb-2">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                                <span class="ms-1 text-muted small">4.6 (1354)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div id="carouselguashaIndicators" class="carousel slide guasha">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carouselguashaIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#carouselguashaIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                            <img src="./guasha.39.37 AM.png" class="d-block w-100" id="data-cart-img-6" alt="...">
+                            </div>
+                            <div class="carousel-item">
+                            <img src="./guashamodel.06.44 PM.png" class="d-block w-100" alt="...">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselguashaIndicators" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselguashaIndicators" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                        </div>
+                         <div class="card-body product-card-home" data-img-id="data-cart-img-6">
+                            <h5 class="card-title product-title">Gua Sha</h5>
+                            <p class="card-text">A hand polished smooth sculpting stone designed for gentle facial massage and tension relief. Encourages gentle massage while helping release everyday facial and jawline tension.</p>
+                            <div class="product-meta-row">
+                                <span class="product-price">$14.99</span>
+                                <a href="#fernCartDrawer" title="Cart" aria-label="Cart" role="button" data-bs-toggle="offcanvas" data-bs-target="#fernCartDrawer"><i class="bi bi-bag"></i></a>
+                            </div>
+                            <div class="rating mb-2">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <span class="ms-1 text-muted small">4.6 (1354)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--Ad section-->
+
+        <section class="cleanser position-relative" id="cleanser">
+            <img src="./Ad-1.42.22 PM.png" alt="Cleanser-Ad" class="ad-banner img-fluid w-100">
+            <div class="ad-text">
+                <h1>100% Vegan, Organic Skincare.</h1>
+                <a href="./products.html" class="btn btn-custom">Gentle Daily Cleanser</a>
+            </div>
+        </section>
+
+        <section class="thoughtful-packaging">
+            <div class="container">
+                <div class="d-flex align-items-center gap-2 mb-5">
+                    <div style="height: 2px; background-color: black; flex: 1;"></div>
+                    <h2 class="mb-0">Thoughtful Packaging</h2>
+                    <div style="height: 2px; background-color: black; flex: 1;"></div>
+                </div>
+                <h3 class="text-center mb-5">Kind to Your Skin, Kinder to the Planet</h3>
+                 <div class="row g-3">
+                    <div class="col-md-4">
+                        <div class="thoughtful-packaging position-relative rounded-4 overflow-hidden">
+                            <img src="./Recyclable.55.49 PM.png" class="w-100 h-100 object-fit-cover" alt="thoughtful-packaging 1">
+                        <div class="thoughtful-packaging position-absolute bottom-0 start-0 end-0 text-center p-4">
+                    </div>
+                </div>
+            </div>
+                <div class="col-md-4">
+                    <div class="thoughtful-packaging-relative rounded-4 overflow-hidden">
+                        <img src="./Eco-Friendly.56.35 PM.png" class="w-100 h-100 object-fit-cover" alt="thoughtful-packaging 2">
+                        <div class="thoughtful-packaging position-absolute bottom-0 start-0 end-0 text-center p-4">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="thoughtful-packaging-relative rounded-4 overflow-hidden">
+                        <img src="./sustain.57.25 PM.png" class="w-100 h-100 object-fit-cover" alt="thoughtful-packaging 3">
+                    <div class="thoughtful-packaging position-absolute bottom-0 start-0 end-0 text-center p-4">
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </div>
+    </div>
+    </section>
+    
+    <div class="d-flex align-items-center justify-content-center gap-2 mb-5">
+        <div style="height: 2px; background-color: black; flex: 1;"></div>
+        <h2 class="mb-0">#1 Dermatologist Recommended Skincare Brand</h2>
+        <div style="height: 2px; background-color: black; flex: 1;"></div>
+    </div>  
+    <img src="./scientists.51.20 PM.png" alt="scientists" class="ad-banner img-fluid w-100">
+
+
+    <!-- Footer -->
+        <footer class="border-top">
+            <div class="container">
+                <div class="row">
+
+            <!-- Stay In Touch Card -->
+                    <div class="col-md-8">
+                        <div class="card mb-3">
+                            <div class="row g-0">
+                                <div class="col-md-4">
+                                    <img src="./Fern-Footer.png" class="img-fluid rounded-start" >
+                                </div>
+
+                                 <div class="col-md-8">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Sign Up For 15% Off</h5>
+                                        <p class="card-text">Your voice is always wanted to be heard here at Fern. At Fern everyone is family, we're open to questions and problems, we try our best to exceed our customers needs. </p>
+                                        <input class="form-control" type="email" name="email" placeholder="email@company.com">
+                                        <button type="button" class="footer-button">Subscribe</button>
+                                        <p class="footer-provide">By providing your email address you're agreeing to being sent emails on Fern's latest products and thing that we know you'll love to hear. Welcome to the Fern Family, we're glad you're here and we hope you enjoy everything we have to offer, thank you for choosing Fern! (This can be changed at any time)</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+            <!-- Company Card -->
+                    <div class="col-md-4">
+                        <div class="card mb-3">
+                            <div class="card-body">
+                                <h5 class="card-title">Company</h5>
+                                <h6 class="footer-aboutus">Want to learn more about the company? Click here.</h6>
+                                <a href="./aboutUs.html" class="card-link">About Us</a>
+                                <h6 class="footer-products">More Products?</h6>
+                                <a href="./products.html" class="card-link">Products</a>
+                                <h6 class="footer-home">Not sure whats best for you? Click here</h6>
+                                <a href="./skincareTips.html" class="card-link">Skincare Tips</a>
+                                <h6 class="footer-home">Or to the quiz</h6>
+                                <a href="./skincarequiz.html" class="card-link">Quiz</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Cart Modal -->
+        <div class="offcanvas offcanvas-end" id="fernCartDrawer" tabindex="-1" aria-labelledby="fernCartDrawerLabel">
+            <div class="offcanvas-header border-bottom">
+                <h5 class="offcanvas-title fw-semibold" id="fernCartDrawerLabel">Your Cart</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+
+            <div class="offcanvas-body d-flex flex-column justify-content-between">
+                <div id="cartItemsContainer" class="overflow-auto pe-1">
+                <div class="text-center py-5">
+                    <p class="text-muted mb-0">Empty Cart</p>
+                </div>
+            </div>
+
+                <div class="border-top pt-3">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <span class="text-muted small">Subtotal</span>
+                        <span id="cartSubtotal" class="fw-semibold">$0.00</span>
+                    </div>
+                    <button type="button" class="btn w-100 py-2 text-white" style="background-color: #2f3e32; border-radius: 8px;" data-bs-dismiss="offcanvas">Checkout</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Account Modal -->
+        <div class="modal fade" id="fernAccountModal" tabindex="-1" aria-labelledby="fernAccountModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content border-0 rounded-4 shadow-sm">
+                    <div class="modal-header border-0 pb-0">
+                        <div>
+                            <p class="text-uppercase small mb-1 text-muted" style="letter-spacing: 0.08em;">Fern Skincare</p>
+                            <h5 class="modal-title fw-semibold" id="fernAccountModalLabel">Account Sign In</h5>
+                        </div>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+
+                    <div class="modal-body pt-3">
+                        <form onsubmit="return false;">
+                            <div class="mb-3">
+                                <label for="fernEmail" class="form-label small">Email address</label>
+                                <input type="email" class="form-control" id="fernEmail" placeholder="email@company.com">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="fernPassword" class="form-label small">Password</label>
+                                <input type="password" class="form-control" id="fernPassword" placeholder="Password">
+                            </div>
+
+                            <button type="submit" class="btn w-100 py-2 text-white" style="background-color: #2f3e32; border-radius: 8px;" data-bs-dismiss="modal">Sign In</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script src="./cart.js"></script>
+    </body>
+</html>

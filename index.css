@@ -1,0 +1,816 @@
+.quizpage {
+    background-color: #4d5348;
+    color: #93a487;
+}
+
+.navbar-brand {
+    margin-left: 40px; 
+}
+
+
+.quiz-box {
+    max-width: 750px;
+    margin: 50px auto;
+    padding: 35px;
+}
+
+.quiz-radio {
+    display: none;
+}
+
+.quiz-choice {
+    display: block;
+    width: 100%;
+    padding: 12px 24px;
+    margin-bottom: 12px;
+    background-color: #191a19c7;
+    border: 1px solid #000000;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.quiz-choice:hover {
+    background-color: #0d0d0dc7;
+}
+
+.quiz-radio:checked + .quiz-choice {
+    background-color: #050505cc;
+    color: #ffffff;
+}
+
+.next-box {
+    display: none;
+}
+
+.next-btn {
+    opacity: 0.35;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+}
+
+#q1 .quiz-radio:checked ~ .next-box .next-btn,
+#q2 .quiz-radio:checked ~ .next-box .next-btn,
+#q3 .quiz-radio:checked ~ .next-box .next-btn {
+    opacity: 1;
+    pointer-events: auto;
+    display: flex;
+}
+
+#q4-starter:checked ~ .next-starter,
+#q4-glow:checked ~ .next-glow,
+#q4-balance:checked ~ .next-balance,
+#q4-protect:checked ~ .next-protect {
+    display: flex;
+}
+
+.startinfo-box , 
+.protectinfo-box ,
+.glowinfo-box ,
+.balanceinfo-box  {
+    color: #1A2916;
+}
+
+.card .card-image-top {
+    object-fit: cover;
+    height: 300px;
+    width: 100%;
+}
+
+.card-title {
+    font-weight: bold;
+}
+
+body{
+    background-color: #717a6a;
+    color: black;
+}
+
+.navbar{
+    position: static;
+    background-color: #7d8a7a;
+}
+
+.nav-wrap {
+    z-index: 1000;
+    position: sticky;
+    top: 0;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    background-color: #7d8a7a;
+    min-height: 70px;
+}
+
+
+.navbar-brand {
+    position: absolute;
+    left: 30px;
+    margin: 0;
+}
+
+.navbar-brand img {
+    height: 100px;
+    width: auto;
+    display: block;
+}
+
+.navbar-brand:hover {
+    opacity: 0.85;
+}
+
+.nav-link {
+    color: #1e241f;
+    font-weight: 500;
+    font-size: 0.92rem;
+    padding: 0.45rem 1.05rem;
+    border-radius: 999px;
+    transition: background-color 0.25s ease, color 0.25 ease;
+}
+
+.nav-link:hover{
+    color: #1e241f;
+    background-color: #FFFFFF3D;
+}
+
+.nav-icons {
+    position: absolute;
+    align-items: center;
+    right: 30px;
+    display: flex;
+    gap: 13px;
+}
+
+.nav-icons a {
+    color: #000000;
+    font-size: 22px;
+}
+
+.nav-icons a:hover {
+    opacity: 0.65;
+}
+
+.navbar-nav .nav-link.active {
+    font-weight : 600;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 12px;
+}
+
+.btn-custom {
+    --bs-btn-color: #ffffff;
+    --bs-btn-bg: #294536;
+    --bs-btn-hover-bg: #3B5A45;
+}
+
+header {
+    height: auto;
+    width: 100%;
+    overflow: hidden;
+}
+.home-page {
+    padding: 24px;
+    height: auto; 
+}
+
+.carousel-item {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 550px;
+  overflow: hidden;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right center;
+}
+
+.AF1{
+    border-radius: 10px;
+    border-style: solid;
+    height: 300px;
+}
+
+.AF4{
+    border-radius: 10px;
+    border-style: solid;
+    height: 300px;
+}
+
+.Ingredient{
+    margin-top: 20px;
+}
+
+.card{
+    background-color: #fae8d4;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #294536;
+}
+
+.home-page {
+  padding-top: 80px;
+  padding-bottom: 60px;
+}
+
+h2 {
+    text-align: center;
+    font-family: "Times New Roman", serif;
+    margin-top: 0;
+    margin-bottom: 70px;
+    padding-top: 40px;
+    color: #060d06;
+}
+
+h3 {
+    font-style: italic;
+    color: #9fb8a5;
+}
+
+.New{
+    padding-top: 80px;
+    padding-bottom: 0px;
+}
+
+#carouselProductIndicators .carousel-item img {
+  height: 450px; 
+  object-fit: cover;
+  object-position: center; 
+}
+
+.form-label{
+    padding-top: 10px;
+}
+
+.Bestsell{
+    padding-top: 80px;
+}
+
+
+.motto-text {
+    font-family: sans-serif;
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: #9fb8a5;
+    margin-bottom: 0.25rem;
+}
+
+.main-heading {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.15;
+    color: #000000;
+    margin-bottom: 0;
+}
+
+.filter-radio {
+    display: none;
+}
+
+.filter-bar-container {
+    background-color: #f4f1ea;
+    border: 1px solid #d4d4cd;
+    border-radius: 1rem;
+    padding: 0.5rem 0.75rem;
+    box-shadow: 0 2px 5px #e7e4dc;
+}
+
+.filter-pill-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+.filter-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.5rem 1.1rem;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    background-color: transparent;
+    color: #2f3e32;
+    font-size: 0.88rem;
+    font-weight: 500;
+    cursor: pointer;
+    user-select: none;
+    transition: all 0.2s ease;
+}
+
+.filter-pill:hover {
+    color: #ffffff;
+    background-color: #282c26;
+}
+
+#filter-all:checked ~ .filter-bar-container label[for="filter-all"],
+#filter-featured:checked ~ .filter-bar-container label[for="filter-featured"],
+#filter-cleansers:checked ~ .filter-bar-container label[for="filter-cleansers"],
+#filter-treatments:checked ~ .filter-bar-container label[for="filter-treatments"],
+#filter-moisturizers:checked ~ .filter-bar-container label[for="filter-moisturizers"] {
+    background-color: #2f3e32;
+    color: #ffffff;
+    border-color: #2f3e32;
+}
+
+#filter-featured:checked ~ .product-grid .product-item:not([data-cat*="featured"]),
+#filter-cleansers:checked ~ .product-grid .product-item:not([data-cat*="cleansers"]),
+#filter-treatments:checked ~ .product-grid .product-item:not([data-cat*="treatments"]),
+#filter-moisturizers:checked ~ .product-grid .product-item:not([data-cat*="moisturizers"]) {
+    display: none;
+}
+
+.product-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background-color: #ffffff;
+    border: 1px solid rgb(186, 238, 189);
+    border-radius: 1rem;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px rgb(83, 89, 78);
+}
+
+.img-box {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.45s ease;
+}
+
+.product-card:hover .img-box img {
+    transform: scale(1.04);
+}
+
+.product-body {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    padding: 1.25rem;
+}
+
+.product-category-label {
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.3rem;
+}
+
+.product-title {
+    font-style: normal;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #294536;
+    margin-bottom: 0.4rem;
+}
+
+.product-desc {
+    font-size: 0.86rem;
+    color: #4a554c;
+    margin-bottom: 1.25rem;
+}
+
+.product-meta-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 0.85rem;
+    margin-top: auto;
+    gap: 0.75rem;
+}
+
+.product-price {
+    font-weight: 600;
+    color: #2f3e32;
+}
+
+.btn-pill {
+    padding: 0.45rem 1rem;
+    border-radius: 999px;
+    border: none;
+    background-color: #2f3e32;
+    color: #ffffff;
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.btn-pill:hover {
+    background-color: #1f2b22;
+}
+
+.product-badge-pill {
+    position: absolute;
+    top: 0.85rem;
+    left: 0.85rem;
+    z-index: 2;
+    background-color: #5a6258;
+    color: #ffffff;
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 0.32rem 0.75rem;
+    border-radius: 999px;
+}
+
+.ad-text {
+    position: absolute;
+    top: 50%;
+    right: 12%;
+    color: #1f2e24;
+}
+
+.featured {
+    font-family: sans-serif;
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: #9fb8a5;
+    margin-bottom: 0.25rem;
+    text-align: center;
+}
+
+footer{
+    background-color: #7d8a7a;
+    padding-top: 50px;
+}
+
+.footer-aboutus{
+    margin-top: 10px;
+}
+
+.footer-products{
+    margin-top: 10px;
+}
+
+.footer-home{
+    margin-top: 10px;
+}
+
+h5{
+    margin-top: 10px;
+}
+
+.footer-provide{
+    margin-top: 30px;
+}
+
+a{
+    color: #2f5425;
+}
+ 
+ /* fern about us css*/
+
+ .fern-about-intro {
+    background-color: #f9f7ef;
+    padding: 65px 20px;
+ }
+
+ .fern-about-intro h2 {
+    font-family: "Times New Roman", serif;
+    font-size: 28px;
+    color:#2f3e32;
+    margin-bottom: 18px; 
+ }
+
+ .fern-about-intro p {
+    max-width: 650px;
+    margin: auto;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #596356;
+ }
+
+ .fern-about-features {
+    padding-bottom: 65px;
+ }
+
+ .fern-about-placeholder {
+    min-height: 320px;
+    height: 100%;
+    background: linear-gradient(135deg, #d5d9ca, #a5b09a);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #53624e;
+    font-size: 12px;
+    letter-spacing: 2px;
+ }
+
+ .fern-about-text{
+    background-color: #304535; 
+    color: #fffdf2;
+    min-height: 320px;
+    height: 100%;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+ }
+
+ .fern-about-text span{
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #cbd6c2;
+    margin-bottom:12px;
+ }
+
+ .fern-about-text h2{
+    font-family: "Times New Roman", serif;
+    font-size: 25px;
+    margin-bottom: 18px;
+ }
+
+ .fern-about-text p{
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 0;
+ }
+
+ .fern-about-banner{
+    background-color: #304535;
+    color: #fffdf2;
+    padding: 60px 15%;
+ }
+
+ .fern-about-banner h2{
+    font-family: "Times New Roman", serif;
+    font-size: 27px;
+    line-height: 1.6;
+    max-width: 850px;
+    margin: 20px auto 0;
+ }
+
+ .fern-about-label{
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #fffdf2;
+ }
+
+.fern-about-story h2{
+    font-family: "Times New Roman", serif;
+    font-size: 29px;
+    color: #304535;
+    margin: 18px 0;
+}
+
+.fern-story-image {
+    min-height: 350px;
+}
+
+.fern-about-cta{
+    background-color: #899184;
+    color: #263b2e;
+    padding: 45px 20px;
+}
+
+.fern-about-cta h2{
+    font-family: "Times New Roman", serif;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.fern-about-button{
+    display: inline-block;
+    background-color: 
+    color: #304535;
+    text-decoration: none;
+    padding: 13px 25px;
+    font-size: 11px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+ /* fern skincare tips css*/
+
+ 
+
+ .fern-library{
+    padding-top:65px;
+    padding-bottom:65px;
+    color:#303b30;
+ }
+
+ .fern-library-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    margin-bottom:35px;
+ }
+
+ .fern-library-header h1{
+    font-size: 38px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #303b30;
+ }
+
+ .fern-library-header p{
+    max-width:530px;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #000000;
+    margin-bottom: 0;
+ }
+
+ .fern-featured-article{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+    margin: 25px 0 40px;
+ }
+
+.fern-featured-text{
+    padding: 25px 0;
+}
+
+.fern-category-label{
+    display:block;
+    font-size: 10px;
+    color: #303B30;
+    margin-bottom: 10px;
+    letter-spacing: 0.4px;
+}
+
+.fern-featured-text h2{
+    font-size: 27px;
+    font-weight: 600;
+    line-height: 1.3;
+    max-width: 450px;
+    margin-bottom: 15px;
+    color:#303B30;
+}
+
+.fern-featured-text p{
+    font-size: 13px;
+    line-height: 1.8;
+    color: #777b70;
+    max-width: 430px;
+}
+
+.fern-article-date{
+    display: block;
+    font-size: 10px;
+    color: #19250d;
+    margin-top: 12px;
+}
+
+.fern-read-link{
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 12px;
+    color: #19250d;
+    text-decoration: none;
+    border-bottom: 1px solid #19250d;
+    padding-bottom: 5px;
+}
+
+.fern-read-link:hover{
+    color: #849078;
+}
+
+/*
+.fern-featured-image {
+    width: 100%;
+    height: 310px;
+    overflow: hidden;
+}
+
+.fern-featured-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+*/
+
+.fern-article-section{
+    margin-top: 25px;
+    margin-bottom: 65px;
+}
+
+.fern-article-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 35px 25px;
+}
+
+.fern-article-card{
+    min-width:0;
+}
+
+.fern-article-card img{
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.fern-article-card h3{
+    font-size: 15px;
+    line-height: 1.45;
+    font-weight: 600;
+    color: #19250d;
+    margin-bottom: 9px;
+}
+
+.fern-article-card p{
+    font-size: 11px;
+    line-height: 1.5;
+    color: #19250d;
+    margin-bottom: 8px;
+}
+
+.fern-dry-guide{
+    background-color:#f4f5f0;
+    padding: 55px 45px;
+    margin-top: 65px;
+}
+
+.fern-dry-guide-heading{
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.fern-dry-guide-heading h2{
+    font-size: 27px;
+    font-weight: 600;
+    color: #19250d;
+    margin-bottom: 12px;
+}
+
+.fern-dry-guide-heading p{
+    font-size: 13px;
+    color: #19250d;
+}
+
+.fern-guide-card{
+    height: 100%;
+    background-color:#ffffff;
+    padding: 25px;
+}
+
+.fern-guide-card h3{
+    font-size: 17px;
+    font-weight: 600;
+    color: #19250d;
+    margin-bottom: 18px;
+}
+
+.fern-guide-card ol, .fern-guide-card ul{
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+
+.fern-guide-card li{
+    font-size: 12px;
+    line-height: 1.9;
+    color: #19250d;
+    padding-bottom: 8px;
+}
+
+.fern-library {
+    width: 100%;
+    max-width: 1320px; /* Constrains the whole section directly */
+    margin: 0 auto;    /* Centers the entire block */
+    padding: 65px 25px;
+    box-sizing: border-box;
+    color: #303b30;
+}
+
+.fern-library .container {
+    width: 100%;
+    max-width: 1320px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.Skincareimg{
+    height: fit-content;
+    width: 600px;
+}
+
+
+.footer-button{
+    margin-top: 10px;
+}

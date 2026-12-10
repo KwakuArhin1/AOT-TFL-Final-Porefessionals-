@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+        <title>Fern Skincare</title>
+        
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+        <link rel="stylesheet" href="./index.css">
+         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script> 
+    </head>
+
+        <body>
+        <!-- NavBar -->
+        <div class="nav-wrap">
+        <nav class="navbar navbar-expand-lg navbar-light">
+            <div class="container-fluid justify-content-center"> 
+            <a class="navbar-brand" href="../index.html">
+                <img src="../logo.png" alt="Fern Skincare">
+            </a>
+                <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                    <div class="navbar-nav text-center gap-3">
+                        <a class="nav-item nav-link" href="../index.html">Home<span class="sr-only"></span></a> <a class="nav-item nav-link" href="../products.html">Products</a> <a class="nav-item nav-link active" href="../skincareTips.html">Skincare Tips</a> <a class="nav-item nav-link" href="../aboutUs.html">About Us</a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+
+        <!-- Icons -->
+            <div class="nav-icons">
+                <a href="#fernAccountModal" title="Account" aria-label="Account" role="button" data-bs-toggle="modal" data-bs-target="#fernAccountModal"><i class="bi bi-person"></i></a>
+
+                <a href="#fernCartDrawer" title="Cart" aria-label="Cart" role="button" data-bs-toggle="offcanvas" data-bs-target="#fernCartDrawer"><i class="bi bi-bag"></i></a>
+            </div>
+        </div>
+        <!-- Header -->
+        <section class="fern-library">
+            <div class="fern-library-header container">
+                <div>
+                    <h1>The Fern Journal</h1>
+                    <p>Discover the science behind healthy skin. Explore simple routines, ingredient insights, and skincare tips designed to help you understand and care for your skin.</p>
+                </div>
+            </div>
+
+            <!-- Article -->
+            <div class="container">
+                <div class="fern-featured-article">
+                    <div class="fern-feature-text">
+                        <span class="fern-category-label">Skin Science</span>
+                        <h2>Dry Skin vs. Dehydrated Skin: Understanding the Difference</h2>
+                        <p>Learn what causes dry and dehyrdated skin, how to recgonize the difference, and how to build a routine that supports your skin's moisture.</p>
+                        <span class="fern-article-date">December 2026</span>
+                        <a href="https://www.healthline.com/health/beauty-skin-care/dry-vs-dehydrated" class="https://www.healthline.com/health/beauty-skin-care/dry-vs-dehydrated">Read Article</a>
+                    </div>
+                    <div class="fern-featured-image">
+                        <img class="Skincareimg" src="../dry-vs-dehydrated.png" alt="Placeholder image">
+                    </div>
+                </div>
+            </div>
+            <div class="container fern-article-section">
+                <div class="fern-article-grid" id="fernArticleGrid">
+                    <article class="fern-article-card" data-category="routines">
+                        <img src="./Refreshing Splash at the Modern Sink.png" alt="Placeholder image">
+                        <span class="fern-category-label">Skin Routines</span>
+                        <h3>Building a Gentle Morning Skincare Routine</h3>
+                        <p>Discover the simple steps that can help you start with your day with comfortable, refreshed skin. </p>
+                        <span class="fern-article-date">December 2026</span>
+                        <a href="https://dryskin.co.uk/articles/skincare-routine-for-dry-skin.html" class="https://dryskin.co.uk/articles/skincare-routine-for-dry-skin.html">Read Article</a>
+                    </article>
+                    <article class="fern-article-card" data-category="ingredients">
+                        <img src="./skincaretips2.png" alt="Placeholder image">
+                        <span class="fern-category-label">Ingredients</span>
+                        <h3>Understanding Hydration and Hyaluronic Acid</h3>
+                        <p>Explore how hydrating ingredients help attract and retain moisture in your skincare routine</p>
+                        <span class="fern-article-date">December 2026</span>
+                        <a href="https://www.harvardhealth.org/medications-and-treatments/hyaluronic-acid-for-skin-benefits-how-to-use-it-and-side-effects" class="https://www.harvardhealth.org/medications-and-treatments/hyaluronic-acid-for-skin-benefits-how-to-use-it-and-side-effects">Read Article</a>
+                    </article>
+                    <article class="fern-article-card" data=category="science">
+                        <img src="./understandingneeds.jpeg" alt="Placeholder image">
+                        <span class="fern-category-label">Skin Science</span>
+                        <h3>Understanding the Needs of Combination Skin</h3>
+                        <p>Learn why different areas of your face may need different levels of hydration and care.</p>
+                        <span class="fern-article-date">December 2026</span>
+                        <a href="#fern-dry-skin-guide" class="fern-read-link">Read Article</a>
+                    </article>
+                    <article class="fern-article-card" data-category="routines">
+                        <img src="./skincaretips4.png" alt="Placeholder image">
+                        <span class="fern-category-label">Skin Routines</span>
+                        <h3>Creating a Simple Routine for Oily Skin</h3>
+                        <p>Explore a gentle cleansing and lightweight hydration for an everyday skincare routine.</p>
+                        <span class="fern-article-date">December 2026</span>
+                        <a href="#fern-dry-skin-guide" class="fern-read-link">Read Article</a>
+                    </article>
+                    <article class="fern-article-card" data-category="tips">
+                         <img src="./skincaretips5.png" alt="Placeholder image">
+                         <span class="fern-category-label">Skincare Tips</span>
+                         <h3>Small Habits That Suppory Healthy Skin</h3>
+                         <p>From gentle cleansing to daily sun protection, learn how simple habits can support your skin.</p>                       
+                         <span class="fern-article-date">December 2026</span>
+                         <a href="#fern-dry-skin-guide" class="fern-read-link">Read Article</a>
+                    </article>
+                </div>
+                <p id="fernNoResults" class="text-center mt-4" hidden>No articles found. Try another search.</p>
+            </div>
+            <!-- Simple Guide For Skincare -->
+            <div class="container" id="fern-dry-skin-guide">
+                <div class="fern-dry-guide">
+                    <div class="gern-dry-guide-heading">
+                        <span class="fern-category-label">Featured Guide</span>
+                        <h2>A Simple Guide to Caring for Dry Skin</h2>
+                        <p>A consistent routine can help keep dry skin feeling comfortable and moisturized</p>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="fern-guide-card">
+                                <h3>Mourning Routine</h3>
+                                <ol>
+                                    <li>Wash your face with a gentle cleanser and lukewarm water</li>
+                                    <li>Apply moisturizer while your skin is slightly damp.</li>
+                                    <li>Apply sunscreen with SPF 30 or higher</li>
+                                </ol>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="fern-guide-card">
+                                <h3>Night Routine</h3>
+                                <ol>
+                                    <li>Gently wash your face.</li>
+                                    <li>Apply moisturizer after washing your face</li>
+                                </ol>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="fern-guide-card">
+                                <h3>Tips for Dry Skin</h3>
+                                <ul>
+                                    <li>Avoid using very hot water.</li>
+                                    <li>Use gentle, fragrance-free skincare products.</li>
+                                    <li>Avoid harsh scrubs.</li>
+                                    <li>Try not to scratch itchy skin.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    <!-- Footer -->
+        <footer class="border-top">
+            <div class="container">
+                <div class="row">
+            <!-- Stay In Touch Card -->
+                    <div class="col-md-8">
+                        <div class="card mb-3">
+                            <div class="row g-0">
+                                <div class="col-md-4">
+                                    <img src="./Fern-Footer.png" class="img-fluid rounded-start" >
+                                </div>
+                                 <div class="col-md-8">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Stay In Touch</h5>
+                                        <p class="card-text">Your voice is always wanted to be heard here at Fern. At Fern everyone is family, we're open to questions and problems, we try our best to exceed our customers needs. </p>
+                                        <input class="form-control" type="email" name="email" placeholder="email@company.com">
+                                        <button type="button" class="footer-button">Subscribe</button>
+                                        <p class="footer-provide">By providing your email address you're agreeing to being sent emails on Fern's latest products and thing that we know you'll love to hear. Welcome to the Fern Family, we're glad you're here and we hope you enjoy everything we have to offer, thank you for choosing Fern! (This can be changed at any time)</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+            <!-- Company Card -->
+                    <div class="col-md-4">
+                        <div class="card mb-3">
+                            <div class="card-body">
+                                <h5 class="card-title">Company</h5>
+                                <h6 class="footer-aboutus">Want to learn more about the company? Click here.</h6>
+                                <a href="./aboutUs.html" class="card-link">About Us</a>
+                                <h6 class="footer-products">More Products? Click Here</h6>
+                                <a href="./products.html" class="card-link">Products</a>
+                                <h6 class="footer-home">Going Back Home? Click Here</h6>
+                                <a href="./index.html" class="card-link">Home</a>
+                                <h6 class="footer-home">To the quiz</h6>
+                                <a href="./skincarequiz.html" class="card-link">Quiz</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </footer>
+
+        <!-- Cart Modal -->
+        <div class="offcanvas offcanvas-end" id="fernCartDrawer" tabindex="-1" aria-labelledby="fernCartDrawerLabel">
+            <div class="offcanvas-header border-bottom">
+                <h5 class="offcanvas-title fw-semibold" id="fernCartDrawerLabel">Your Cart</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+
+            <div class="offcanvas-body d-flex flex-column justify-content-between">
+                <div id="cartItemsContainer" class="overflow-auto pe-1">
+                <div class="text-center py-5">
+                    <p class="text-muted mb-0">Empty Cart</p>
+                </div>
+            </div>
+
+                <div class="border-top pt-3">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <span class="text-muted small">Subtotal</span>
+                        <span id="cartSubtotal" class="fw-semibold">$0.00</span>
+                    </div>
+                    <button type="button" class="btn w-100 py-2 text-white" style="background-color: #2f3e32; border-radius: 8px;" data-bs-dismiss="offcanvas">Checkout</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Account Modal -->
+        <div class="modal fade" id="fernAccountModal" tabindex="-1" aria-labelledby="fernAccountModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content border-0 rounded-4 shadow-sm">
+                    <div class="modal-header border-0 pb-0">
+                        <div>
+                            <p class="text-uppercase small mb-1 text-muted" style="letter-spacing: 0.08em;">Fern Skincare</p>
+                            <h5 class="modal-title fw-semibold" id="fernAccountModalLabel">Account Sign In</h5>
+                        </div>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+
+                    <div class="modal-body pt-3">
+                        <form onsubmit="return false;">
+                            <div class="mb-3">
+                                <label for="fernEmail" class="form-label small">Email address</label>
+                                <input type="email" class="form-control" id="fernEmail" placeholder="email@company.com">
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="fernPassword" class="form-label small">Password</label>
+                                <input type="password" class="form-control" id="fernPassword" placeholder="Password">
+                            </div>
+
+                            <button type="submit" class="btn w-100 py-2 text-white" style="background-color: #2f3e32; border-radius: 8px;" data-bs-dismiss="modal">Sign In</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+    <script src="./cart.js"></script>
+</html>
